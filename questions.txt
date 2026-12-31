@@ -1,0 +1,12 @@
+Which keyword defines a function in Python?|def
+Which data type stores key-value pairs?|dict,dictionary
+Which function returns the length of a list?|len,len()
+Which keyword starts a loop that runs while a condition is true?|while
+Which symbol starts a comment in Python?|#,hash
+Which method removes spaces from both ends of a string?|strip,strip()
+Which method converts a string to lowercase?|lower,lower()
+Which module is used to shuffle a list?|random
+Is a tuple mutable or immutable?|immutable
+Which function reads input from the user?|input,input()
+
+
